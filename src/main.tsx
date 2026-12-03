@@ -35,6 +35,7 @@ function App() {
           <p className='text-5xl'>
             {`Left until ${selectedSubject.name} ` + ((selectedSubject.paper)? `paper ${selectedSubject.paper}!`: '!')}
           </p>
+          <p className='text-2xl'>(For BSD year 11 IGCSE Mocks.)</p>
         </div>
       </Background>
     </>
