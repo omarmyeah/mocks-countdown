@@ -64,7 +64,7 @@ export default function DateOptions({setDate, setSubject}: DateOptionsProps) {
                             })
                         }}
                         >
-                        Paper 1
+                        Paper {paper.num}
                     </DropdownMenuItem>
                 ))}
             </DropdownMenuGroup>
