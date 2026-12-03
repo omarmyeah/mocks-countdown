@@ -1,36 +1,32 @@
-import CountDown from './CountDown.tsx'
+import CountDown from './components/CountDown.tsx'
 import Background from './components/Background.tsx'
 import Navbar from './components/Navbar.tsx'
 import ReactDOM from "react-dom/client";
-import { BrowserRouter, Routes, Route } from "react-router";
-import { useState } from "react";
-
+import { StrictMode, useState } from "react";
+import DateOptions from '#components/DateOptions';
+import { dateObjectToMs } from './helpers.ts';
 
 //import { data } from './data.json'
-const [selectedMock, setSelectedMock] = useState<number>();
 
-ReactDOM.createRoot(document.getElementById('root')!).render(
-  <BrowserRouter>
-    <Routes>
-      <Route path="/" element={
-        <>
-        <Navbar CenteredItems={
-        // todo}></Navbar>
+function App() {
+  const [selectedMock, setSelectedMock] = useState<number>(
+    dateObjectToMs(new Date(2027, 0, 10, 8))
+  );
+
+  return (
+    <>
+      <Navbar CenteredItems={<DateOptions setDate={setSelectedMock} />} />
       <Background>
         <div className="flex flex-row items-center h-screen">
           <CountDown date={selectedMock} />
         </div>
       </Background>
-        </>
-      } />
-    </Routes>
-  </BrowserRouter>,
-);
+    </>
+  );
+}
 
-/*
-<Navbar CenteredItems={
-        data.map((subject) => (
-          
-        ))
-      }/>
-*/
+ReactDOM.createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
