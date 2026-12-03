@@ -32,11 +32,11 @@ function App() {
           <div className="flex flex-row items-center">
             <CountDown date={selectedMock} />
           </div>
-          <p className='text-5xl'>
+          <p className='text-5xl mt-5'>
             {`Left until ${selectedSubject.name} ` + ((selectedSubject.paper)? `paper ${selectedSubject.paper}!`: '!')}
           </p>
           <p className='text-2xl'>(For BSD year 11 IGCSE Mocks.)</p>
-          <p>Created by <span className='text-sky-500'>Omar Manzary</span></p>
+          <p>Created by <span className='text-red-400'>Omar Manzary</span></p>
         </div>
       </Background>
     </>
