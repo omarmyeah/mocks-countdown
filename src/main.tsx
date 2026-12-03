@@ -8,17 +8,33 @@ import { dateObjectToMs } from './helpers.ts';
 
 //import { data } from './data.json'
 
+export interface Subject {
+  name: string,
+  paper: number,
+}
+
 function App() {
   const [selectedMock, setSelectedMock] = useState<number>(
     dateObjectToMs(new Date(2027, 0, 10, 8))
   );
+  const [selectedSubject, setSelectedSubject] = useState<Subject>(
+    {
+      name: "First mock",
+      paper: 0,
+    }
+  );
 
   return (
     <>
-      <Navbar CenteredItems={<DateOptions setDate={setSelectedMock} />} />
+      <Navbar CenteredItems={<DateOptions setDate={setSelectedMock} setSubject={setSelectedSubject} />} />
       <Background>
-        <div className="flex flex-row items-center h-screen">
-          <CountDown date={selectedMock} />
+        <div className="flex flex-col justify-center h-screen items-center">
+          <div className="flex flex-row items-center">
+            <CountDown date={selectedMock} />
+          </div>
+          <p className='text-5xl'>
+            {`Left until ${selectedSubject.name} ` + ((selectedSubject.paper)? `paper ${selectedSubject.paper}!`: '!')}
+          </p>
         </div>
       </Background>
     </>

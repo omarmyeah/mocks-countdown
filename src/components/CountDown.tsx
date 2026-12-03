@@ -1,5 +1,5 @@
-import { useCountdown } from "./useCountdown";
-import CardCenteredContents from "./components/Card";
+import { useCountdown } from "../useCountdown";
+import CardCenteredContents from "./Card";
 import type { PropsWithChildren } from "react";
 
 function DateContainer({ children }: PropsWithChildren) {

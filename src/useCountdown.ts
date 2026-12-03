@@ -51,9 +51,11 @@ export const useCountdown = (targetMs: number) => {
     );
 
     useEffect(()=> {
-        setInterval(() => {
+        const interval = setInterval(() => {
             setTimeLeft(calculateTimeLeft(targetMs));
         }, 1000);
+
+        return () => clearInterval(interval);
         // 1000ms for per second
     }, [targetMs])
 
