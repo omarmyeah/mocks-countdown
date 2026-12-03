@@ -26,9 +26,10 @@ function App() {
 
   return (
     <>
-      <Navbar CenteredItems={<DateOptions setDate={setSelectedMock} setSubject={setSelectedSubject} />} />
+      
       <Background>
-        <div className="flex flex-col justify-center h-screen items-center">
+        <Navbar CenteredItems={<DateOptions setDate={setSelectedMock} setSubject={setSelectedSubject} />} />
+        <div className="flex flex-col justify-center flex-1 items-center">
           <div className="flex flex-row items-center">
             <CountDown date={selectedMock} />
           </div>
