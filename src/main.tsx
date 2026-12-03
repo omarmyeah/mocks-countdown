@@ -36,6 +36,7 @@ function App() {
             {`Left until ${selectedSubject.name} ` + ((selectedSubject.paper)? `paper ${selectedSubject.paper}!`: '!')}
           </p>
           <p className='text-2xl'>(For BSD year 11 IGCSE Mocks.)</p>
+          <p>Created by <span className='text-sky-500'>Omar Manzary</span></p>
         </div>
       </Background>
     </>
