@@ -14,6 +14,14 @@ interface DateOptionsProps {
     setSubject: React.Dispatch<React.SetStateAction<Subject>>
 }
 
+interface SubjectInData {
+    name: string
+    paperOne?: string
+    paperTwo?: string
+    paperThree?: string
+    paperFour?: string
+}
+
 export default function DateOptions({setDate, setSubject}: DateOptionsProps) {
     // get the dates from json file by reading key 'data' 
     // list of objects
@@ -28,7 +36,15 @@ export default function DateOptions({setDate, setSubject}: DateOptionsProps) {
 
     return (
         <>
-        {subjects.map((subject) => (
+        {subjects.map((subject: SubjectInData) => {
+        const papers = [
+          { num: 1, date: subject.paperOne },
+          { num: 2, date: subject.paperTwo },
+          { num: 3, date: subject.paperThree },
+          { num: 4, date: subject.paperFour },
+        ].filter((p) => Boolean(p.date))
+
+        return (
         <DropdownMenu key={subject.name}>
         <DropdownMenuTrigger 
         render={
@@ -38,60 +54,23 @@ export default function DateOptions({setDate, setSubject}: DateOptionsProps) {
         }/>
         <DropdownMenuContent>
             <DropdownMenuGroup>
-            <DropdownMenuItem>
-                <button 
-                onClick={() => {
-                    setDate(dateStringToMs(subject.paperOne))
-                    setSubject({
-                        name: subject.name,
-                        paper: 1,
-                    })
-                }}
-                >
-                Paper 1
-                </button>
-            </DropdownMenuItem>
-            <DropdownMenuItem>
-                <button 
-                onClick={() => {
-                    setDate(dateStringToMs(subject.paperOne))
-                    setSubject({
-                        name: subject.name,
-                        paper: 2,
-                    })
-                }}>
-                Paper 2
-                </button>
-            </DropdownMenuItem>
-            {subject.paperThree && (<DropdownMenuItem>
-                <button 
-                onClick={() => {
-                    setDate(dateStringToMs(subject.paperOne))
-                    setSubject({
-                        name: subject.name,
-                        paper: 3,
-                    })
-                }}>
-                Paper 3
-                </button>
-            </DropdownMenuItem>)}
-            {subject.paperFour && (<DropdownMenuItem>
-                <button 
-                onClick={() => {
-                    setDate(dateStringToMs(subject.paperOne))
-                    setSubject({
-                        name: subject.name,
-                        paper: 4,
-                    })
-                }}>
-                Paper 4
-                </button>
-            </DropdownMenuItem>)
-            }
+                {papers.map((paper) => (
+                    <DropdownMenuItem
+                        onClick={() => {
+                            setDate(dateStringToMs(paper.date))
+                            setSubject({
+                                name: subject.name,
+                                paper: paper.num,
+                            })
+                        }}
+                        >
+                        Paper 1
+                    </DropdownMenuItem>
+                ))}
             </DropdownMenuGroup>
         </DropdownMenuContent>
         </DropdownMenu>
-        ))}
-      </>
+        )})}
+        </>
     );
 }
