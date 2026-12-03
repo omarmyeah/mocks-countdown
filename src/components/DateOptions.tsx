@@ -63,6 +63,7 @@ export default function DateOptions({setDate, setSubject}: DateOptionsProps) {
                                 paper: paper.num,
                             })
                         }}
+                        className="focus:text-sky-500"
                         >
                         Paper {paper.num}
                     </DropdownMenuItem>
