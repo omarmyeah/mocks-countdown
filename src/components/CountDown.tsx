@@ -20,9 +20,9 @@ export default function CountDown({ date }: CountDownParams) {
 
     if (timeLeft) {
         return (
-            <div className="grid grid-cols-4">
+            <div className="flex flex-row justify-around flex-wrap gap-y-2">
                 {measurements.map((measurement) => (
-                <div className="col-span-1 mx-20" key={measurement}>
+                <div className="mx-20" key={measurement}>
                     <CardCenteredContents key={measurement}>
                         <DateContainer>
                         <h1 className="text-9xl tabular-nums">{timeLeft[measurement]}</h1>
