@@ -65,20 +65,6 @@ export default function DateOptions(
             </DropdownMenuContent>
             </DropdownMenu>
         ))}
-        <DropdownMenu>
-          <DropdownMenuTrigger render={<button className='text-foreground'>Biology</button>} />
-          <DropdownMenuContent>
-            <DropdownMenuGroup>
-              <DropdownMenuItem>
-                <NavLink className="" to='/biology/1'>Paper 1</NavLink>
-              </DropdownMenuItem>
-              
-              <DropdownMenuItem>
-                <NavLink className="" to='/biology/2'>Paper 2</NavLink>
-              </DropdownMenuItem>
-            </DropdownMenuGroup>
-          </DropdownMenuContent>
-        </DropdownMenu>
       </>
     );
 }
