@@ -1,106 +1,106 @@
 {
-    "data": [
-        {
-            "name": "English Language",
-            "paperOne": "2027-01-10T08:00:00",
-            "paperTwo": "2027-01-18T11:15:00"
-        },
-        {
-            "name": "Business Studies",
-            "paperOne": "2027-01-10T11:15:00",
-            "paperTwo": "2027-01-17T11:15:00"
-        },
-        {
-            "name": "ICT",
-            "paperOne": "2027-01-10T13:10:00",
-            "paperTwo": "2027-01-14T08:00:00",
-            "paperThree": "2027-01-21T08:00:00"
-        },
-        {
-            "name": "Biology",
-            "paperOne": "2027-01-11T08:00:00",
-            "paperTwo": "2027-01-18T13:10:00"
-        },
-        {
-            "name": "Economics",
-            "paperOne": "2027-01-11T11:15:00",
-            "paperTwo": "2027-01-18T08:00:00"
-        },
-        {
-            "name": "PE",
-            "paperOne": "2027-01-11T11:15:00",
-            "paperTwo": "2027-01-18T08:00:00"
-        },
-        {
-            "name": "Arabic",
-            "paperOne": "2027-01-11T13:10:00",
-            "paperTwo": "2027-01-12T11:15:00",
-            "paperThree": "2027-01-12T13:10:00",
-            "paperFour": "2027-01-19T11:15:00"
-        },
-        {
-            "name": "Chemistry",
-            "paperOne": "2027-01-12T08:00:00",
-            "paperTwo": "2027-01-19T13:10:00"
-        },
-        {
-            "name": "French",
-            "paperOne": "2027-01-13T13:10:00",
-            "paperTwo": "2027-01-12T11:15:00",
-            "paperThree": "2027-01-17T13:10:00",
-            "paperFour": "2027-01-19T11:15:00"
-        },
-        {
-            "name": "Spanish",
-            "paperOne": "2027-01-14T13:10:00",
-            "paperTwo": "2027-01-12T11:15:00",
-            "paperThree": "2027-01-12T13:10:00",
-            "paperFour": "2027-01-19T11:15:00"
-        },
-        {
-            "name": "Psychology",
-            "paperOne": "2027-01-12T11:15:00",
-            "paperTwo": "2027-01-19T11:15:00"
-        },
-        {
-            "name": "Computer Science",
-            "paperOne": "2027-01-13T08:00:00",
-            "paperTwo": "2027-01-20T08:00:00"
-        },
-        {
-            "name": "Geography",
-            "paperOne": "2027-01-13T08:00:00",
-            "paperTwo": "2027-01-20T08:00:00"
-        },
-        {
-            "name": "English Literature",
-            "paperOne": "2027-01-13T11:15:00",
-            "paperTwo": "2027-01-19T08:00:00"
-        },
-        {
-            "name": "History",
-            "paperOne": "2027-01-14T08:00:00",
-            "paperTwo": "2027-01-21T08:00:00"
-        },
-        {
-            "name": "Maths Foundation",
-            "paperOne": "2027-01-14T11:15:00",
-            "paperTwo": "2027-01-21T11:15:00"
-        },
-        {
-            "name": "Maths Higher",
-            "paperOne": "2027-01-14T11:15:00",
-            "paperTwo": "2027-01-21T11:15:00"
-        },
-        {
-            "name": "Further Maths",
-            "paperOne": "2027-01-14T11:15:00",
-            "paperTwo": "2027-01-21T11:15:00"
-        },
-        {
-            "name": "Physics",
-            "paperOne": "2027-01-17T08:00:00",
-            "paperTwo": "2027-01-21T13:10:00"
-        }
-    ]
+  "data": [
+    {
+      "name": "English Language",
+      "paperOne": "2027-01-10T08:00:00",
+      "paperTwo": "2027-01-18T11:15:00"
+    },
+    {
+      "name": "Business Studies",
+      "paperOne": "2027-01-10T11:15:00",
+      "paperTwo": "2027-01-17T11:15:00"
+    },
+    {
+      "name": "ICT",
+      "paperOne": "2027-01-10T13:10:00",
+      "paperTwo": "2027-01-14T08:00:00",
+      "paperThree": "2027-01-21T08:00:00"
+    },
+    {
+      "name": "Biology",
+      "paperOne": "2027-01-11T08:00:00",
+      "paperTwo": "2027-01-18T13:10:00"
+    },
+    {
+      "name": "Economics",
+      "paperOne": "2027-01-11T11:15:00",
+      "paperTwo": "2027-01-18T08:00:00"
+    },
+    {
+      "name": "PE",
+      "paperOne": "2027-01-11T11:15:00",
+      "paperTwo": "2027-01-18T08:00:00"
+    },
+    {
+      "name": "Arabic",
+      "paperOne": "2027-01-11T13:10:00",
+      "paperTwo": "2027-01-12T11:15:00",
+      "paperThree": "2027-01-12T13:10:00",
+      "paperFour": "2027-01-19T11:15:00"
+    },
+    {
+      "name": "Chemistry",
+      "paperOne": "2027-01-12T08:00:00",
+      "paperTwo": "2027-01-19T13:10:00"
+    },
+    {
+      "name": "French",
+      "paperOne": "2027-01-13T13:10:00",
+      "paperTwo": "2027-01-12T11:15:00",
+      "paperThree": "2027-01-17T13:10:00",
+      "paperFour": "2027-01-19T11:15:00"
+    },
+    {
+      "name": "Spanish",
+      "paperOne": "2027-01-14T13:10:00",
+      "paperTwo": "2027-01-12T11:15:00",
+      "paperThree": "2027-01-12T13:10:00",
+      "paperFour": "2027-01-19T11:15:00"
+    },
+    {
+      "name": "Psychology",
+      "paperOne": "2027-01-12T11:15:00",
+      "paperTwo": "2027-01-19T11:15:00"
+    },
+    {
+      "name": "Computer Science",
+      "paperOne": "2027-01-13T08:00:00",
+      "paperTwo": "2027-01-20T08:00:00"
+    },
+    {
+      "name": "Geography",
+      "paperOne": "2027-01-13T08:00:00",
+      "paperTwo": "2027-01-20T08:00:00"
+    },
+    {
+      "name": "English Literature",
+      "paperOne": "2027-01-13T11:15:00",
+      "paperTwo": "2027-01-19T08:00:00"
+    },
+    {
+      "name": "History",
+      "paperOne": "2027-01-14T08:00:00",
+      "paperTwo": "2027-01-21T08:00:00"
+    },
+    {
+      "name": "Maths Foundation",
+      "paperOne": "2027-01-14T11:15:00",
+      "paperTwo": "2027-01-21T11:15:00"
+    },
+    {
+      "name": "Maths Higher",
+      "paperOne": "2027-01-14T11:15:00",
+      "paperTwo": "2027-01-21T11:15:00"
+    },
+    {
+      "name": "Further Maths",
+      "paperOne": "2027-01-14T11:15:00",
+      "paperTwo": "2027-01-21T11:15:00"
+    },
+    {
+      "name": "Physics",
+      "paperOne": "2027-01-17T08:00:00",
+      "paperTwo": "2027-01-21T13:10:00"
+    }
+  ]
 }
