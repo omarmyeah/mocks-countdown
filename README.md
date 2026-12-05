@@ -11,12 +11,12 @@ I used React + Vite to build this website.
 ### ⚛ Why react?
 - A frontend framework I'm fairly comfortable working with
 - Allows smooth page navigation with `react router` if needed.
-- Contains state (`useState()`) which was used in this project (update the countdown every second.)
+- Built-in state management (`useState()`) which was used in this project (update the countdown every second.)
 
 ### ❓ Why no backend or meta-framework, like Next.js?
-A backend wasn't needed here, all operations can be client side for this app, nor was SSR needed because this project doesn't require strong SEO; it's mainly for the ~70 people in my grade level at my school.
-
-Also, no backend allowed fast development velocity.
+- A backend wasn't needed here, all operations can be client side for this app 
+- No SSR needed because this project doesn't require strong SEO; it's mainly for the ~70 students in my grade level at my school.
+- Not having a backend allowed fast development velocity.
 
 ## ⬇️ Installation
 
