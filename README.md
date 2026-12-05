@@ -2,7 +2,7 @@
 
 A very simple countdown website I made for my schoolmates that shows the amount of time left in days, hours, minutes and seconds until the first mock examination as well as a variety of subjects' mocks' papers in a certain mock exam season in the school. 
 
-The website is currently live at <a href="https://mocks-countdown.vercel.app" target="_blank">mocks-countdown.vercel.app</a>
+The website is currently live at (https://mocks-countdown.vercel.app)[https://mocks-countdown.vercel.app]
 
 ## 👾 Stack
 
