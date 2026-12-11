@@ -40,3 +40,10 @@ pnpm dev
 ## 💻 Usage
 
 The website displays the countdown till the first (earliest) mock exam by default. You can select a subject from the navbar by clicking on it which opens a dropdown then clicking on the paper you want to view the time left until.
+
+## 🧭 Potential new features
+
+- Add a 0 infront of 1
+- Add a first paper and last paper selection feature.
+- Improve the layout by making the subject and paper selection a dropdown, changing the background gradient, and changing the font.
+- To the existing first paper feature (It's limited) make it tell the user which paper that is instead of just "First mock"
