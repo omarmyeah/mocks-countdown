@@ -1,5 +1,5 @@
 import { NavLink } from "react-router";
-import notFoundImage from "../assets/404.png"
+import notFoundImage from "../assets/404.png";
 
 export default function PageNotFound() {
   return (
@@ -8,10 +8,7 @@ export default function PageNotFound() {
         <h1 className="text-8xl mb-10">404</h1>
         <h1 className="text-5xl mb-3">Page not found.</h1>
         <NavLink to="/" end>
-          <button
-            name="Go home"
-            className="w-3/4 text-xl"
-          />
+          <button name="Go home" className="w-3/4 text-xl" />
         </NavLink>
       </div>
       <div className="">

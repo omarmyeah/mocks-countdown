@@ -29,7 +29,7 @@ export default function DateOptions() {
           { num: 2, date: subject.paperTwo },
           { num: 3, date: subject.paperThree },
           { num: 4, date: subject.paperFour },
-        ].filter(p => Boolean(p.date));
+        ].filter((p) => Boolean(p.date));
 
         return (
           <DropdownMenu key={subject.name}>
@@ -43,12 +43,17 @@ export default function DateOptions() {
             <DropdownMenuContent>
               <DropdownMenuGroup>
                 {papers.map((paper) => (
-                  <DropdownMenuItem 
+                  <DropdownMenuItem
                     key={paper.num}
                     className="focus:text-sky-500"
-                    render={<NavLink to={`/${index}/${paper.num}`} className="w-full h-full" />}
+                    render={
+                      <NavLink
+                        to={`/${index}/${paper.num}`}
+                        className="w-full h-full"
+                      />
+                    }
                   >
-                      Paper {paper.num}
+                    Paper {paper.num}
                   </DropdownMenuItem>
                 ))}
               </DropdownMenuGroup>

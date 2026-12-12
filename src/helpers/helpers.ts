@@ -8,7 +8,10 @@ export const dateStringToMs = (dateString: string | undefined): number => {
   return new Date(dateString).getTime();
 };
 
-export const getPaperDate = (subject: SubjectInData, paperNumber: number): string | undefined => {
+export const getPaperDate = (
+  subject: SubjectInData,
+  paperNumber: number,
+): string | undefined => {
   const paperMap: Record<number, SubjectInData["paperOne"]> = {
     1: subject.paperOne,
     2: subject.paperTwo,
@@ -17,4 +20,4 @@ export const getPaperDate = (subject: SubjectInData, paperNumber: number): strin
   };
 
   return paperMap[paperNumber];
-}
+};

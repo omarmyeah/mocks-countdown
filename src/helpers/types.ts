@@ -10,3 +10,8 @@ export interface SubjectInData {
   paperThree?: string;
   paperFour?: string;
 }
+
+export interface nowHook {
+  now: number;
+  setNow: React.Dispatch<React.SetStateAction<number>>;
+}

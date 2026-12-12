@@ -1,6 +1,7 @@
 import { useCountdown } from "../helpers/useCountdown";
 import CardCenteredContents from "./Card";
 import type { PropsWithChildren } from "react";
+import type { nowHook } from "@/helpers/types";
 
 function DateContainer({ children }: PropsWithChildren) {
   return (
@@ -8,14 +9,18 @@ function DateContainer({ children }: PropsWithChildren) {
   );
 }
 
-const formatNumber = (num: number) => String(num).padStart(2, '0');
+const formatNumber = (num: number) => String(num).padStart(2, "0");
 
-interface CountDownParams {
+interface CountDownParams extends nowHook {
   date: number;
 }
 
-export default function CountDown({ date }: CountDownParams) {
-  const timeLeft = useCountdown(date);
+export default function CountDown({ date, now, setNow }: CountDownParams) {
+  const timeLeft = useCountdown({
+    targetMs: date,
+    now: now,
+    setNow: setNow,
+  });
   const measurements = ["days", "hours", "minutes", "seconds"] as const;
 
   if (timeLeft) {

@@ -10,18 +10,9 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<App />} />
-        <Route 
-          path=":SubjectId/:PaperNumber" 
-          element={<App />}
-        />
-        <Route 
-          path="404"
-          element={<PageNotFound />}
-        />
-        <Route 
-          path="*" 
-          element={<Navigate to="/404" replace />}
-        />
+        <Route path=":SubjectId/:PaperNumber" element={<App />} />
+        <Route path="404" element={<PageNotFound />} />
+        <Route path="*" element={<Navigate to="/404" replace />} />
       </Route>
     </Routes>
   </BrowserRouter>,

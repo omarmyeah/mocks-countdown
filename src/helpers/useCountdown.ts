@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import type { nowHook } from "@/helpers/types";
 
 interface DividedTime {
   days: number;
@@ -7,16 +8,23 @@ interface DividedTime {
   seconds: number;
 }
 
-export const useCountdown = (targetMs: number) => {
+interface useCountdownParams extends nowHook {
+  targetMs: number;
+}
+
+export const useCountdown = ({ targetMs, now, setNow }: useCountdownParams) => {
   // the strat is that we're gnna calculate the time every sec.
   // i dont think we need to just reduce the seconds by itself
   // without recalculating because this isnt server side
   // so performance doesnt really matter nor does compute power.
 
-  const calculateTimeLeft = (targetMs: number): DividedTime | false => {
+  const calculateTimeLeft = (
+    now: number,
+    targetMs: number,
+  ): DividedTime | false => {
     // if past targetMs then
     // Date.now() returns ms not s so we're gnna work in terms of that.
-    const difference = targetMs - Date.now();
+    const difference = targetMs - now;
     // console.log(difference) -> -1794433222350
 
     if (difference <= 0) {
@@ -46,19 +54,20 @@ export const useCountdown = (targetMs: number) => {
     };
   };
 
-  const [timeLeft, setTimeLeft] = useState<DividedTime | false>(() =>
+  /*const [timeLeft, setTimeLeft] = useState<DividedTime | false>(() =>
     calculateTimeLeft(targetMs),
-  );
+  );*/
+
+  const timeLeft = calculateTimeLeft(now, targetMs);
 
   useEffect(() => {
-    setTimeLeft(calculateTimeLeft(targetMs));
     const interval = setInterval(() => {
-      setTimeLeft(calculateTimeLeft(targetMs));
+      setNow(Date.now());
     }, 1000);
 
     return () => clearInterval(interval);
     // 1000ms for per second
-  }, [targetMs]);
+  }, [setNow]);
 
   // finally return timeLeft a state that updates dynamically
   return timeLeft;
