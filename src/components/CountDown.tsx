@@ -8,6 +8,8 @@ function DateContainer({ children }: PropsWithChildren) {
   );
 }
 
+const formatNumber = (num: number) => String(num).padStart(2, '0');
+
 interface CountDownParams {
   date: number;
 }
@@ -18,13 +20,13 @@ export default function CountDown({ date }: CountDownParams) {
 
   if (timeLeft) {
     return (
-      <div className="flex flex-row justify-around flex-wrap gap-y-2">
+      <div className="flex flex-row justify-around flex-wrap gap-y-18">
         {measurements.map((measurement) => (
           <div className="mx-20" key={measurement}>
             <CardCenteredContents>
               <DateContainer>
                 <h1 className="text-9xl tabular-nums">
-                  {timeLeft[measurement]}
+                  {formatNumber(timeLeft[measurement])}
                 </h1>
                 <h1 className="capitalize">
                   {timeLeft[measurement] == 1
