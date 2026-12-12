@@ -6,7 +6,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import data from "../data.json";
-import { dateStringToMs } from "@/helpers";
+import { dateStringToMs } from "@/helpers/helpers";
 import type { Subject } from "@/main";
 
 interface DateOptionsProps {

@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar.tsx";
 import ReactDOM from "react-dom/client";
 import { StrictMode, useState } from "react";
 import DateOptions from "#components/DateOptions";
-import { dateObjectToMs } from "./helpers.ts";
+import { dateObjectToMs } from "./helpers/helpers.ts";
 
 //import { data } from './data.json'
 

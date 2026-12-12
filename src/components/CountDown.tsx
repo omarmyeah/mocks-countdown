@@ -1,4 +1,4 @@
-import { useCountdown } from "../useCountdown";
+import { useCountdown } from "../helpers/useCountdown";
 import CardCenteredContents from "./Card";
 import type { PropsWithChildren } from "react";
 
