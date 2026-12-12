@@ -1,9 +1,9 @@
+import { Analytics } from '@vercel/analytics/react';
 import ReactDOM from "react-dom/client";
-import { BrowserRouter, Routes, Route } from "react-router";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router";
 import App from "./App";
-import PageNotFound from "./pages/PageNotFound";
 import Layout from "./layouts/Layout";
-import { Navigate } from "react-router";
+import PageNotFound from "./pages/PageNotFound";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <BrowserRouter>
@@ -15,5 +15,6 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
         <Route path="*" element={<Navigate to="/404" replace />} />
       </Route>
     </Routes>
+    <Analytics />
   </BrowserRouter>,
 );

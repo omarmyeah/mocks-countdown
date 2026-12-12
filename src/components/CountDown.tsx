@@ -1,7 +1,7 @@
+import type { nowHook } from "@/helpers/types";
+import type { PropsWithChildren } from "react";
 import { useCountdown } from "../helpers/useCountdown";
 import CardCenteredContents from "./Card";
-import type { PropsWithChildren } from "react";
-import type { nowHook } from "@/helpers/types";
 
 function DateContainer({ children }: PropsWithChildren) {
   return (
