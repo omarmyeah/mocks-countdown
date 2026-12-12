@@ -6,15 +6,10 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import data from "../data.json";
-import { dateStringToMs } from "@/helpers/helpers";
 import type { SubjectInData } from "@/helpers/types";
+import { NavLink } from "react-router";
 
-interface DateOptionsProps {
-  setDate: React.Dispatch<React.SetStateAction<number>>;
-  setSubject: React.Dispatch<React.SetStateAction<string>>;
-}
-
-export default function DateOptions({ setDate, setSubject }: DateOptionsProps) {
+export default function DateOptions() {
   // get the dates from json file by reading key 'data'
   // list of objects
   const subjects = data.data;
@@ -28,7 +23,7 @@ export default function DateOptions({ setDate, setSubject }: DateOptionsProps) {
 
   return (
     <>
-      {subjects.map((subject: SubjectInData) => {
+      {subjects.map((subject: SubjectInData, index: number) => {
         const papers = [
           { num: 1, date: subject.paperOne },
           { num: 2, date: subject.paperTwo },
@@ -48,14 +43,13 @@ export default function DateOptions({ setDate, setSubject }: DateOptionsProps) {
             <DropdownMenuContent>
               <DropdownMenuGroup>
                 {papers.map((paper) => (
-                  <DropdownMenuItem
-                    onClick={() => {
-                      setDate(dateStringToMs(paper.date));
-                      setSubject(`${subject.name} paper ${paper.num}`)
-                    }}
+                  <DropdownMenuItem 
+                    key={paper.num}
                     className="focus:text-sky-500"
                   >
-                    Paper {paper.num}
+                    <NavLink to={`/${index}/${paper.num}`} className="w-full h-full">
+                      Paper {paper.num}
+                    </NavLink>
                   </DropdownMenuItem>
                 ))}
               </DropdownMenuGroup>
