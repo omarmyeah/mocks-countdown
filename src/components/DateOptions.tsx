@@ -7,19 +7,11 @@ import {
 } from "@/components/ui/dropdown-menu";
 import data from "../data.json";
 import { dateStringToMs } from "@/helpers/helpers";
-import type { Subject } from "@/main";
+import type { SubjectInData } from "@/helpers/types";
 
 interface DateOptionsProps {
   setDate: React.Dispatch<React.SetStateAction<number>>;
-  setSubject: React.Dispatch<React.SetStateAction<Subject>>;
-}
-
-interface SubjectInData {
-  name: string;
-  paperOne?: string;
-  paperTwo?: string;
-  paperThree?: string;
-  paperFour?: string;
+  setSubject: React.Dispatch<React.SetStateAction<string>>;
 }
 
 export default function DateOptions({ setDate, setSubject }: DateOptionsProps) {
@@ -42,7 +34,7 @@ export default function DateOptions({ setDate, setSubject }: DateOptionsProps) {
           { num: 2, date: subject.paperTwo },
           { num: 3, date: subject.paperThree },
           { num: 4, date: subject.paperFour },
-        ].filter((p) => Boolean(p.date));
+        ].filter(p => Boolean(p.date));
 
         return (
           <DropdownMenu key={subject.name}>
@@ -59,10 +51,7 @@ export default function DateOptions({ setDate, setSubject }: DateOptionsProps) {
                   <DropdownMenuItem
                     onClick={() => {
                       setDate(dateStringToMs(paper.date));
-                      setSubject({
-                        name: subject.name,
-                        paper: paper.num,
-                      });
+                      setSubject(`${subject.name} paper ${paper.num}`)
                     }}
                     className="focus:text-sky-500"
                   >
