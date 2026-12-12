@@ -2,6 +2,8 @@ import { useParams } from "react-router";
 import jsonData from "../data.json";
 import { dateStringToMs } from "@/helpers/helpers";
 import { getPaperDate } from "@/helpers/helpers";
+import { Navigate } from "react-router";
+import { useLocation } from "react-router";
 
 // this file is an ABOMINATION of code structure btw
 
@@ -29,6 +31,12 @@ const parseParamInt = ({val, max = Infinity, min = 0}: parseParamIntProps): numb
 
 export default function DateSetter({setDate, setExam}: DateSetterProps) {
     // todo: set the exam paper asw
+    const location = useLocation();
+
+    if (location.pathname == "/") {
+        return null;
+    }
+
     const { SubjectId, PaperNumber } = useParams();
 
     const subjectsArray = jsonData.data;
@@ -38,14 +46,19 @@ export default function DateSetter({setDate, setExam}: DateSetterProps) {
         max: subjectsArray.length - 1
     });
 
-    // todo return some kind of 404 indicator
-    if (validatedSubjectNumber === null) return null;
-
-    const subject = subjectsArray[validatedSubjectNumber]
     const validatedPaperNumber = parseParamInt({
         val: PaperNumber, 
         max: 3,
-    });
+    }); 
+
+    console.log(validatedSubjectNumber)
+
+    // todo return some kind of 404 indicator
+    if (validatedSubjectNumber === null || validatedPaperNumber === null) {
+        return <Navigate to="/404" replace />;
+    }
+
+    const subject = subjectsArray[validatedSubjectNumber]
 
     // ok, what do we wanna do now.
     // we wanna like set the 1. date 2. subject +paper name eg `Econ paper 2`

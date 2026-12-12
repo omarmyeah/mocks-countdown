@@ -2,7 +2,6 @@ import { useState } from "react";
 import DateOptions from "#components/DateOptions";
 import { dateObjectToMs } from "./helpers/helpers.ts";
 import CountDown from "./components/CountDown.tsx";
-import Background from "./components/Background.tsx";
 import Navbar from "./components/Navbar.tsx";
 import DateSetter from "#components/DateSetter";
 
@@ -14,21 +13,13 @@ export default function App() {
 
   return (
     <>
+      <Navbar CenteredItems={<DateOptions />} />
       <DateSetter setExam={setSelectedExam} setDate={setSelectedDate} />
-      <Background>
-        <Navbar
-          CenteredItems={
-            <DateOptions
-              setDate={setSelectedDate}
-              setSubject={setSelectedExam}
-            />
-          }
-        />
         <div className="flex flex-col justify-center flex-1 items-center">
           <div className="flex flex-row items-center">
             <CountDown date={selectedDate} />
           </div>
-          <p className="text-5xl mt-5">
+          <p className="text-5xl mt-5 text-center">
             {`Left until ${selectedExam} !`}
           </p>
           <p className="text-2xl">(For year 11 IGCSE Mocks)</p>
@@ -36,7 +27,6 @@ export default function App() {
             Created by <span className="text-red-400">Omar Manzary</span>
           </p>
         </div>
-      </Background>
     </>
   );
 }
