@@ -48,7 +48,7 @@ export default function DateSetter({setDate, setExam}: DateSetterProps) {
 
     const validatedPaperNumber = parseParamInt({
         val: PaperNumber, 
-        max: 3,
+        max: 4,
     }); 
 
     console.log(validatedSubjectNumber)
