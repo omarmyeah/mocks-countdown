@@ -46,10 +46,9 @@ export default function DateOptions() {
                   <DropdownMenuItem 
                     key={paper.num}
                     className="focus:text-sky-500"
+                    render={<NavLink to={`/${index}/${paper.num}`} className="w-full h-full" />}
                   >
-                    <NavLink to={`/${index}/${paper.num}`} className="w-full h-full">
                       Paper {paper.num}
-                    </NavLink>
                   </DropdownMenuItem>
                 ))}
               </DropdownMenuGroup>
