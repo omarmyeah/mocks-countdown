@@ -33,7 +33,7 @@ export default function CountDown({ date, now, setNow }: CountDownParams) {
                 <h1 className="text-9xl tabular-nums">
                   {formatNumber(timeLeft[measurement])}
                 </h1>
-                <h1 className="capitalize">
+                <h1 className="capitalize text-foreground">
                   {timeLeft[measurement] == 1
                     ? measurement.slice(0, -1).toUpperCase()
                     : measurement.toUpperCase()}
